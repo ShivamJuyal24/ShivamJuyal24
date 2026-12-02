@@ -1,0 +1,83 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><base href="../"><style>:root{--page:#ffffff;--panel:#ffffff;--stripe:#f6f8fa;--fg:#1f2328;--muted:#59636e;--border:#d1d9e0;--link:#0969da}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--fg); font: 16px/1.5 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+.frame { max-width: 1016px; margin: 24px auto; padding: 32px; border: 1px solid var(--border); border-radius: 6px; background: var(--panel); }
+@media (max-width: 767px) { .frame { margin: 0; padding: 16px; border: 0; } }
+.markdown-body a { color: var(--link); text-decoration: none; }
+.markdown-body a:hover { text-decoration: underline; }
+.markdown-body h1,.markdown-body h2,.markdown-body h3 { line-height: 1.25; font-weight: 600; margin-top: 24px; margin-bottom: 16px; }
+.markdown-body h1 { font-size: 2em; padding-bottom: .3em; border-bottom: 1px solid var(--border); }
+.markdown-body h2 { font-size: 1.5em; padding-bottom: .3em; border-bottom: 1px solid var(--border); }
+.markdown-body h3 { font-size: 1.25em; }
+.markdown-body p { margin-top: 0; margin-bottom: 16px; }
+.markdown-body table { display: block; width: max-content; max-width: 100%; overflow: auto; border-spacing: 0; border-collapse: collapse; margin-top: 0; margin-bottom: 16px; }
+.markdown-body table tr { background: var(--panel); border-top: 1px solid var(--border); }
+.markdown-body table tr:nth-child(2n) { background: var(--stripe); }
+.markdown-body table th,.markdown-body table td { padding: 6px 13px; border: 1px solid var(--border); }
+.markdown-body img { max-width: 100%; background: transparent; }
+.markdown-body blockquote { margin: 0 0 16px; padding: 0 1em; color: var(--muted); border-left: .25em solid var(--border); }
+.markdown-body hr { height: .25em; padding: 0; margin: 24px 0; background: var(--border); border: 0; }
+.markdown-body sub { font-size: 11px; color: var(--muted); }
+.markdown-body br { line-height: 1.5; }
+</style></head><body><main class="frame markdown-body"><table width="100%"><tr>
+<td width="30%" valign="middle" align="left"><a href="https://github.com/ShivamJuyal24"><img src="https://avatars.githubusercontent.com/u/120201456?v=4" width="170" alt="Shivam Juyal’s GitHub avatar" /></a><br /><sub>DEHRADUN / INDIA</sub></td>
+<td width="70%" valign="middle"><sub>SHIVAM JUYAL &nbsp; / &nbsp; ENGINEERING FIELDNOTES</sub><h1>Reliable systems.<br />Useful intelligence.</h1>
+<p>I’m Shivam, a backend & AI systems engineer. I build retrieval pipelines, human-reviewed agents, and the services behind them.</p>
+<p><a href="https://shivamjuyal.vercel.app/">Portfolio ↗</a> &nbsp;·&nbsp; <a href="mailto:shivamjuyal.dev@gmail.com">Email ↗</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/shivamjuyal24/">LinkedIn ↗</a></p></td>
+</tr></table>
+<picture>
+  <source media="not all" srcset="assets/metrics-dark.svg" />
+  <img src="assets/metrics-light.svg" width="100%" alt="Engineering in numbers: 10 merged pull requests across four external projects; Quill Hit@1 improved from 54% to 80% on a 50-question offline evaluation; ai-commit had 2,459 npm downloads through 1 December 2026." />
+</picture>
+<p><sub>10 merged PRs · Quill: 54% → 80% Hit@1 on 50 questions · ai-commit: 2,459 npm downloads through 01 Dec 2026</sub></p>
+<br />
+<p><sub>01 / CURRENTLY BUILDING</sub></p>
+<h2>Inflow <sub>— in development</sub></h2>
+<p><strong>An email agent with a human in the loop.</strong> Gmail messages are ingested and classified; replies become reviewable drafts. Sending remains a deliberate, approval-gated action, with reconciliation for uncertain send outcomes. Calendar analysis and scheduling are part of the ongoing work, not a completed public feature.</p>
+<picture>
+  <source media="not all" srcset="assets/inflow-workflow-dark.svg" />
+  <img src="assets/inflow-workflow-light.svg" width="100%" alt="Inflow's publicly documented email flow: Gmail ingestion to classification to drafted reply to human review. Rejected drafts stop; approved drafts can be sent, with uncertain sends reconciled. Calendar workflow is in development." />
+</picture>
+<p><sub>GMAIL → CLASSIFY → DRAFT → HUMAN REVIEW → APPROVE &amp; SEND / REJECT · CALENDAR IN DEVELOPMENT</sub></p>
+<p><a href="https://github.com/ShivamJuyal24/Inflow">Explore Inflow ↗</a>  ·  TypeScript · LangGraph · Gmail API · PostgreSQL</p>
+<hr />
+<p><sub>02 / ENGINEERING IN THE OPEN</sub></p>
+<h2>Changes that made it upstream</h2>
+<p>I contribute fixes that hold up beyond the happy path: payment settlement, accessibility, developer tooling, cross-platform builds, and durable state.</p>
+<h3><a href="https://github.com/endora-commerce/endora-commerce">Endora Commerce ↗</a> <sub>· 7 merged PRs · Nov 2026</sub></h3>
+<p><strong>Payments</strong> — Transaction-safe, idempotent credit release on deferred-order settlement, with durable retry behavior. <a href="https://github.com/endora-commerce/endora-commerce/pull/1675">PR #1675 ↗</a></p>
+<p><strong>Accessibility</strong> — Feedback and rollback on language-preference save failures; keyboard coverage for the audience picker. <a href="https://github.com/endora-commerce/endora-commerce/pull/1775">#1775 ↗</a> · <a href="https://github.com/endora-commerce/endora-commerce/pull/1765">#1765 ↗</a></p>
+<p><strong>Windows &amp; migrations</strong> — Storefront path handling, admin-shell test ownership, and deployment-overlay migration guidance. The storefront fix changed 18 existing failing tests to passing in the reported Windows comparison; the full CLI suite remained non-green. <a href="https://github.com/endora-commerce/endora-commerce/pull/1962">#1962 ↗</a> · <a href="https://github.com/endora-commerce/endora-commerce/pull/1998">#1998 ↗</a> · <a href="https://github.com/endora-commerce/endora-commerce/pull/2004">#2004 ↗</a></p>
+<p><strong>Email rendering</strong> — Guarded variable-backed image sources in transactional emails. <a href="https://github.com/endora-commerce/endora-commerce/pull/1742">#1742 ↗</a></p>
+<p><strong>Elsewhere</strong> — <a href="https://github.com/backnotprop/plannotator/pull/3580">Plannotator #3580</a>: persisted session labels across Inbox restarts. <a href="https://github.com/flisk-sh/flisk-tools/pull/47">flisk-tools #47</a>: fixed trailing-slash redirects while preserving query strings. <a href="https://github.com/antiv/mate/pull/383">MATE #383</a>: added FastAPI auth-route return annotations and contract tests. All three PRs are merged.</p>
+<hr />
+<p><sub>03 / SELECTED SYSTEMS</sub></p>
+<h2><a href="https://github.com/ShivamJuyal24/Quill">Quill ↗</a></h2>
+<p><strong>Document Q&amp;A, with retrieval measured rather than assumed.</strong> PDF ingestion runs through a background queue; vector and keyword results are fused, then reranked before grounded answer generation.</p>
+<blockquote>
+<p><strong>54% → 80% Hit@1</strong> on a 50-question offline evaluation set, comparing vector-only retrieval with hybrid search and reranking at the documented top-four production setting. <a href="https://github.com/ShivamJuyal24/Quill#-evaluation">Read the evaluation methodology ↗</a></p>
+</blockquote>
+<p><a href="https://github.com/ShivamJuyal24/Quill">Source</a>  ·  <a href="https://quill-pink-xi.vercel.app/">Live demo</a>  ·  Node.js · PostgreSQL/pgvector · BullMQ · Gemini · Cohere</p>
+<br />
+<p><sub>DEPLOYMENT INFRASTRUCTURE / LOCAL MVP</sub></p>
+<h3><a href="https://github.com/ShivamJuyal24/PushCloud">PushCloud ↗</a></h3>
+<p>From a public GitHub repository to an isolated Docker build, streamed logs, persisted deployment status, and an S3-backed local preview. Built to understand the boundaries of a deployment platform; production orchestration remains future work.</p>
+<p><sub>Docker · Redis · Socket.IO · PostgreSQL · S3-compatible storage</sub></p>
+<br />
+<p><strong>Published tool</strong>   /   <strong><a href="https://github.com/ShivamJuyal24/ai-commit">ai-commit ↗</a></strong> — A CLI that reads staged diffs and proposes Conventional Commit messages with Groq. Published as <a href="https://www.npmjs.com/package/@the-white-wolf/ai-commit">@the-white-wolf/ai-commit</a>. <strong>2,459 npm downloads</strong> through 01 Dec 2026.</p>
+<hr />
+<p><sub>04 / EXPERIENCE &amp; PRACTICE</sub></p>
+<h3>Webrex Studio <sub>· MERN Developer Intern · Jan–Mar 2026 · Remote</sub></h3>
+<p>Built the graph-generation step of a Claude Code codebase-retrieval workflow and connected graph context with semantic and keyword search. Worked on incremental re-indexing and debugged Node.js API and MongoDB production issues.</p>
+<table width="100%">
+  <tr>
+    <td width="24%" valign="top"><strong>Working vocabulary</strong></td>
+    <td width="76%" valign="top">TypeScript · Python · Node.js · PostgreSQL · Redis<br />LangGraph · RAG evaluation · BullMQ · Docker · GitHub Actions</td>
+  </tr>
+</table>
+<p><strong>Education</strong> — B.Tech in Computer Science &amp; Engineering, Graphic Era Hill University · 2025</p>
+<br />
+<hr />
+<h3>Good systems leave room for a human decision.</h3>
+<p>If you’re working on backend infrastructure or useful AI products, <a href="mailto:shivamjuyal.dev@gmail.com">send me a note</a>.   <a href="https://shivamjuyal.vercel.app/">Portfolio ↗</a>  ·  <a href="https://github.com/ShivamJuyal24">GitHub ↗</a>  ·  <a href="https://www.linkedin.com/in/shivamjuyal24/">LinkedIn ↗</a></p>
+</main></body></html>

@@ -1,136 +1,112 @@
-<!-- SHIVAM JUYAL • GITHUB PROFILE -->
-<!-- Palette: ink #0B0B10 | crimson #A21517 | cream #F6E9E8 | lime #E5EE4E -->
+<!-- Shivam Juyal · Engineering Fieldnotes -->
 
-<div align="center">
-
-<a href="https://github.com/ShivamJuyal24">
-  <img width="100%" alt="Shivam Juyal — Backend Engineer & AI Builder" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B10,55:531017,100:A21517&height=230&section=header&text=Shivam%20Juyal&fontSize=66&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=BACKEND%20ENGINEER%20%20%E2%80%A2%20%20AI%20SYSTEMS%20%20%E2%80%A2%20%20OPEN%20SOURCE&descSize=17&descAlignY=59&descColor=F6E9E8" />
-</a>
-
-<img width="95%" alt="Building useful software, one commit at a time" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=2600&pause=1300&color=E5EE4E&center=true&vCenter=true&width=850&height=44&lines=%24+building+reliable+backends+%26+AI+agents;%24+shipping+developer+tools+people+use;%24+learning+in+public+%2F%2F+open+source" />
-
-<p>
-  <a href="https://www.linkedin.com/in/shivamjuyal24/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-A21517?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:shivamjuyal.dev@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-A21517?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/ShivamJuyal24?tab=repositories"><img alt="Projects" src="https://img.shields.io/badge/Explore%20my%20work-0B0B10?style=for-the-badge&logo=github&logoColor=E5EE4E" /></a>
-</p>
-
-<img alt="1,800+ npm downloads" src="https://img.shields.io/badge/1%2C800%2B-npm%20downloads-E5EE4E?style=flat-square&labelColor=17171D" />
-<img alt="175 automated tests in Inflow" src="https://img.shields.io/badge/175-automated%20tests-E5EE4E?style=flat-square&labelColor=17171D" />
-<img alt="1,000+ DSA problems" src="https://img.shields.io/badge/1%2C000%2B-DSA%20problems-E5EE4E?style=flat-square&labelColor=17171D" />
-
-</div>
-
----
-
-### `01 / about me`
-
-```ts
-const shivam = {
-  role: "Backend / Full-Stack Engineer",
-  location: "India",
-  interests: ["AI agents", "RAG", "developer experience", "distributed systems"],
-  workingWith: ["TypeScript", "Node.js", "Python", "PostgreSQL", "Redis"],
-  previously: "MERN Developer Intern @ Webrex Studio",
-  education: "B.Tech CSE · Graphic Era Hill University · 2025",
-  openTo: "Backend / Software Engineering opportunities",
-};
-```
-
-I like taking products **from zero to working software** — from the API and database to the queue, tests, deployment, and the edge cases in between. Lately I've been working at the intersection of **backend engineering, AI workflows, and developer tooling**.
-
-### `02 / selected work`
-
-<table>
+<table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <h3>📚 <a href="https://github.com/ShivamJuyal24/Quill">Quill</a></h3>
-      <sub><b>RAG PDF Q&A · Retrieval evaluation</b></sub>
-      <p>Document Q&A with asynchronous ingestion, hybrid search, Cohere re-ranking, and Groq → Gemini model failover.</p>
-      <p><b>54% → 80% hit@1</b> on a 50-question golden set; <b>92.7% answer faithfulness</b>.</p>
-      <p><code>Next.js</code> <code>Python</code> <code>pgvector</code> <code>BullMQ</code></p>
-      <a href="https://quill-pink-xi.vercel.app/"><img alt="Live demo" src="https://img.shields.io/badge/Live%20demo-A21517?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-      <a href="https://github.com/ShivamJuyal24/Quill"><img alt="Source code" src="https://img.shields.io/badge/Source-24232A?style=for-the-badge&logo=github&logoColor=white" /></a>
+    <td width="64%" valign="middle">
+      <sub>BACKEND / AI SYSTEMS &nbsp;·&nbsp; DEHRADUN, INDIA</sub>
+      <h1>Shivam Juyal</h1>
+      <h3>Backend & AI systems engineer.</h3>
+      <p>I build retrieval pipelines, human-reviewed agents, and reliable services around them.</p>
+      <p><a href="https://shivamjuyal.vercel.app/">Portfolio ↗</a> &nbsp;·&nbsp; <a href="mailto:shivamjuyal.dev@gmail.com">Email ↗</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/shivamjuyal24/">LinkedIn ↗</a></p>
     </td>
-    <td width="50%" valign="top">
-      <h3>📨 <a href="https://github.com/ShivamJuyal24/inflow">Inflow</a></h3>
-      <sub><b>Human-in-the-loop Gmail agent</b></sub>
-      <p>LangGraph agent that classifies email, prepares replies, and schedules meetings — with explicit approval and idempotent processing.</p>
-      <p><b>88% classification accuracy</b> on 200 emails; <b>175 Vitest tests</b>.</p>
-      <p><code>TypeScript</code> <code>LangGraph</code> <code>OAuth 2.0</code> <code>Vitest</code></p>
-      <a href="https://github.com/ShivamJuyal24/inflow"><img alt="Source code" src="https://img.shields.io/badge/Explore%20repo-A21517?style=for-the-badge&logo=github&logoColor=white" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>☁️ <a href="https://github.com/ShivamJuyal24/PushCloud">PushCloud</a></h3>
-      <sub><b>Multi-tenant deployment platform</b></sub>
-      <p>Deploys React/Vite apps with isolated Docker builds, reverse-proxy routing, and tenant-isolated real-time logs.</p>
-      <p><b>10 concurrent builds</b> load-tested; security tests blocked <b>39/39 unauthorized attempts</b>.</p>
-      <p><code>Docker</code> <code>Node.js</code> <code>Socket.IO</code> <code>Redis</code></p>
-      <a href="https://www.loom.com/share/779a4de2ae9c4e9383ea60edf0575e5b"><img alt="Watch demo" src="https://img.shields.io/badge/Watch%20demo-A21517?style=for-the-badge&logo=loom&logoColor=white" /></a>
-      <a href="https://github.com/ShivamJuyal24/PushCloud"><img alt="Source code" src="https://img.shields.io/badge/Source-24232A?style=for-the-badge&logo=github&logoColor=white" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚡ <a href="https://www.npmjs.com/package/@the-white-wolf/ai-commit">ai-commit</a></h3>
-      <sub><b>Open-source AI CLI · npm</b></sub>
-      <p>A lightweight CLI that reads Git diffs and generates useful commit messages with Groq.</p>
-      <p>Published as <code>@the-white-wolf/ai-commit</code> with <b>1,800+ downloads</b>.</p>
-      <p><code>Node.js</code> <code>CLI</code> <code>Groq</code> <code>npm</code></p>
-      <a href="https://www.npmjs.com/package/@the-white-wolf/ai-commit"><img alt="View npm package" src="https://img.shields.io/badge/View%20on%20npm-A21517?style=for-the-badge&logo=npm&logoColor=white" /></a>
+    <td width="36%" align="right" valign="middle">
+      <a href="https://github.com/ShivamJuyal24"><img src="https://avatars.githubusercontent.com/u/120201456?v=4" width="130" alt="Shivam Juyal’s GitHub avatar" /></a><br />
+      <sub>SHIVAM / 2026</sub>
     </td>
   </tr>
 </table>
 
-<div align="center">
-  <a href="https://github.com/ShivamJuyal24?tab=repositories"><b>More projects →</b></a>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg" />
+  <img src="assets/metrics-light.svg" width="100%" alt="Engineering in numbers: 10 merged pull requests across four external projects; Quill Hit@1 improved from 54% to 80% on a 50-question offline evaluation; ai-commit had 2,459 npm downloads through 1 December 2026." />
+</picture>
 
-### `03 / experience`
-
-**MERN Developer Intern · Webrex Studio** <sub>Jan – Mar 2026 · Remote</sub>
-
-Built the graph-generation backend for a **Claude Code slash command**, combining a codebase dependency graph with hybrid semantic + keyword retrieval. Implemented incremental, event-driven re-indexing that **reduced compute and LLM token usage by an estimated 75–80%** for typical changes; prompt enrichment ran in **under 15 seconds on a 500-file repository**. Also debugged production Node.js APIs and MongoDB services.
-
-
-### `04 / open source`
-
-| Project | Contribution | Pull request |
-| :-- | :-- | :-- |
-| **[Endora Commerce](https://github.com/endora-commerce/endora-commerce)** | Fixed deferred-payment credit release with transaction-safe, idempotent settlement handling, durable retries, and regression tests. | **[PR #1675 · Merged](https://github.com/endora-commerce/endora-commerce/pull/1675)** |
-| **[flisk-tools](https://github.com/flisk-sh/flisk-tools)** | Fixed trailing-slash 404s in Cloudflare Workers/Hono; preserved query strings. **168 tests passing.** | **[PR #47 · Merged](https://github.com/flisk-sh/flisk-tools/pull/47)** |
-| **[MATE](https://github.com/antiv/mate)** | Added Python/FastAPI auth-route return annotations, backed by contract tests. | **[PR #383 · Merged](https://github.com/antiv/mate/pull/383)** |
-
-
-### `05 / tools of the trade`
-
-<div align="center">
-
-<img alt="Languages, frameworks, databases and developer tools" src="https://skillicons.dev/icons?i=ts,js,py,cpp,nodejs,express,nextjs,react,postgres,mongodb,redis,docker,aws,git,github,githubactions&perline=8&theme=dark" />
+<sub>10 merged PRs · Quill: 54% → 80% Hit@1 on 50 questions · ai-commit: 2,459 npm downloads through 01 Dec 2026</sub>
 
 <br />
 
-<sub><b>Also working with:</b> LangGraph · pgvector · BullMQ · Socket.IO · Vitest · OAuth 2.0 · RAG & LLM evaluations</sub>
+<sub>01 / CURRENTLY BUILDING</sub>
 
-</div>
+## Inflow <sub>— in development</sub>
 
-<details>
-  <summary><b>📈 GitHub stats</b></summary>
-  <br />
-  <div align="center">
-    <img height="165" alt="GitHub statistics" src="https://github-readme-stats-three-alpha-83.vercel.app/api?username=ShivamJuyal24&show_icons=true&theme=radical&hide_border=true" />
-    <img height="165" alt="Contribution streak" src="https://streak-stats.demolab.com/?user=ShivamJuyal24&theme=radical&hide_border=true" />
-  </div>
-</details>
+**An email agent with a human in the loop.** Gmail messages are ingested and classified; replies become reviewable drafts. Sending remains a deliberate, approval-gated action, with reconciliation for uncertain send outcomes. Calendar analysis and scheduling are part of the ongoing work, not a completed public feature.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/inflow-workflow-dark.svg" />
+  <img src="assets/inflow-workflow-light.svg" width="100%" alt="Inflow's publicly documented email flow: Gmail ingestion to classification to drafted reply to human review. Rejected drafts stop; approved drafts can be sent, with uncertain sends reconciled. Calendar workflow is in development." />
+</picture>
+
+<sub>GMAIL → CLASSIFY → DRAFT → HUMAN REVIEW → APPROVE &amp; SEND / REJECT · CALENDAR IN DEVELOPMENT</sub>
+
+[Explore Inflow ↗](https://github.com/ShivamJuyal24/Inflow) &nbsp;·&nbsp; TypeScript · LangGraph · Gmail API · PostgreSQL
 
 ---
 
-<div align="center">
+<sub>02 / ENGINEERING IN THE OPEN</sub>
 
-**Have an interesting backend problem, AI idea, or open-source project?**
+## Changes that made it upstream
 
-<a href="mailto:shivamjuyal.dev@gmail.com"><img alt="Get in touch" src="https://img.shields.io/badge/Let's%20build%20something-A21517?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+I contribute fixes that hold up beyond the happy path: payment settlement, accessibility, developer tooling, cross-platform builds, and durable state.
 
-<img width="100%" alt="Build thoughtfully. Ship often." src="https://capsule-render.vercel.app/api?type=waving&color=0:A21517,55:531017,100:0B0B10&height=115&section=footer&text=build%20thoughtfully.%20ship%20often.&fontSize=23&fontColor=FFFFFF&fontAlignY=67" />
+### [Endora Commerce ↗](https://github.com/endora-commerce/endora-commerce) <sub>· 7 merged PRs · Nov 2026</sub>
 
-</div>
+**Payments** — Transaction-safe, idempotent credit release on deferred-order settlement, with durable retry behavior. [PR #1675 ↗](https://github.com/endora-commerce/endora-commerce/pull/1675)
+
+**Accessibility** — Feedback and rollback on language-preference save failures; keyboard coverage for the audience picker. [#1775 ↗](https://github.com/endora-commerce/endora-commerce/pull/1775) · [#1765 ↗](https://github.com/endora-commerce/endora-commerce/pull/1765)
+
+**Windows & migrations** — Storefront path handling, admin-shell test ownership, and deployment-overlay migration guidance. The storefront fix changed 18 existing failing tests to passing in the reported Windows comparison; the full CLI suite remained non-green. [#1962 ↗](https://github.com/endora-commerce/endora-commerce/pull/1962) · [#1998 ↗](https://github.com/endora-commerce/endora-commerce/pull/1998) · [#2004 ↗](https://github.com/endora-commerce/endora-commerce/pull/2004)
+
+**Email rendering** — Guarded variable-backed image sources in transactional emails. [#1742 ↗](https://github.com/endora-commerce/endora-commerce/pull/1742)
+
+**Elsewhere** — [Plannotator #3580](https://github.com/backnotprop/plannotator/pull/3580): persisted session labels across Inbox restarts. [flisk-tools #47](https://github.com/flisk-sh/flisk-tools/pull/47): fixed trailing-slash redirects while preserving query strings. [MATE #383](https://github.com/antiv/mate/pull/383): added FastAPI auth-route return annotations and contract tests. All three PRs are merged.
+
+---
+
+<sub>03 / SELECTED SYSTEMS</sub>
+
+## [Quill ↗](https://github.com/ShivamJuyal24/Quill)
+
+**Document Q&A, with retrieval measured rather than assumed.** PDF ingestion runs through a background queue; vector and keyword results are fused, then reranked before grounded answer generation.
+
+> **54% → 80% Hit@1** on a 50-question offline evaluation set, comparing vector-only retrieval with hybrid search and reranking at the documented top-four production setting. [Read the evaluation methodology ↗](https://github.com/ShivamJuyal24/Quill#-evaluation)
+
+[Source](https://github.com/ShivamJuyal24/Quill) &nbsp;·&nbsp; [Live demo](https://quill-pink-xi.vercel.app/) &nbsp;·&nbsp; Node.js · PostgreSQL/pgvector · BullMQ · Gemini · Cohere
+
+<br />
+
+<sub>DEPLOYMENT INFRASTRUCTURE / LOCAL MVP</sub>
+
+### [PushCloud ↗](https://github.com/ShivamJuyal24/PushCloud)
+
+From a public GitHub repository to an isolated Docker build, streamed logs, persisted deployment status, and an S3-backed local preview. Built to understand the boundaries of a deployment platform; production orchestration remains future work.
+
+<sub>Docker · Redis · Socket.IO · PostgreSQL · S3-compatible storage</sub>
+
+<br />
+
+**Published tool** &nbsp; / &nbsp; **[ai-commit ↗](https://github.com/ShivamJuyal24/ai-commit)** — A CLI that reads staged diffs and proposes Conventional Commit messages with Groq. Published as [@the-white-wolf/ai-commit](https://www.npmjs.com/package/@the-white-wolf/ai-commit). **2,459 npm downloads** through 01 Dec 2026.
+
+---
+
+<sub>04 / EXPERIENCE & PRACTICE</sub>
+
+### Webrex Studio <sub>· MERN Developer Intern · Jan–Mar 2026 · Remote</sub>
+
+Built the graph-generation step of a Claude Code codebase-retrieval workflow and connected graph context with semantic and keyword search. Worked on incremental re-indexing and debugged Node.js API and MongoDB production issues.
+
+<table width="100%">
+  <tr>
+    <td width="24%" valign="top"><strong>Working vocabulary</strong></td>
+    <td width="76%" valign="top">TypeScript · Python · Node.js · PostgreSQL · Redis<br />LangGraph · RAG evaluation · BullMQ · Docker · GitHub Actions</td>
+  </tr>
+</table>
+
+**Education** — B.Tech in Computer Science & Engineering, Graphic Era Hill University · 2025
+
+<br />
+
+---
+
+### Good systems leave room for a human decision.
+
+If you’re working on backend infrastructure or useful AI products, [send me a note](mailto:shivamjuyal.dev@gmail.com). &nbsp; [Portfolio ↗](https://shivamjuyal.vercel.app/) &nbsp;·&nbsp; [GitHub ↗](https://github.com/ShivamJuyal24) &nbsp;·&nbsp; [LinkedIn ↗](https://www.linkedin.com/in/shivamjuyal24/)

@@ -21,6 +21,8 @@ Proof: [merged PRs](https://github.com/search?q=author%3AShivamJuyal24+is%3Amerg
 **[Inflow](https://github.com/ShivamJuyal24/Inflow)** · in development — human-reviewed email agent for Gmail triage, reviewable drafts, approval-gated sending, and uncertain-send reconciliation. Calendar analysis and scheduling remain ongoing, not a completed public feature.
 
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/inflow-workflow-mobile-dark.svg" />
+  <source media="(max-width: 600px)" srcset="assets/inflow-workflow-mobile-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/inflow-workflow-dark.svg" />
   <img src="assets/inflow-workflow-light.svg" width="100%" alt="Inflow email workflow: fetch Gmail messages, classify, draft a reply, pause for human approval, then send. Rejected drafts stop; uncertain sends are reconciled. Calendar analysis and scheduling are in development." />
 </picture>

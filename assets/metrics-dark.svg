@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 110" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering in numbers</title>
+  <desc id="desc">10 merged PRs across four external projects. Quill Hit at one improved from 54 to 80 percent in a 50-question offline evaluation. ai-commit had 2,459 npm downloads through 1 December 2026.</desc>
+  <rect width="960" height="110" fill="#171C19"/>
+  <path d="M0 .5H960M0 109.5H960M317 16V94M630 16V94" stroke="#485449"/>
+  <g fill="#A9BA96" font-family="Arial, sans-serif" font-size="10" letter-spacing="1.5"><text x="25" y="24">OPEN SOURCE</text><text x="345" y="24">RETRIEVAL EVALUATION</text><text x="658" y="24">PUBLISHED TOOL</text></g>
+  <g fill="#E8E6DC" font-family="Arial, sans-serif" font-size="29" font-weight="600"><text x="25" y="62">10 merged PRs</text><text x="345" y="62">54% → 80%</text><text x="658" y="62">2,459 downloads</text></g>
+  <g fill="#A9BA96" font-family="Arial, sans-serif" font-size="12"><text x="25" y="87">four external projects</text><text x="345" y="87">Quill · Hit@1 · 50 questions</text><text x="658" y="87">ai-commit · npm · 01 Dec 2026</text></g>
+</svg>

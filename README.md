@@ -7,15 +7,20 @@
 
 I build retrieval pipelines, human-reviewed agents, and reliable services around them.
 
-[Portfolio](https://shivamjuyal.vercel.app/) · [Email](mailto:shivamjuyal.dev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shivamjuyal24/) · [GitHub](https://github.com/ShivamJuyal24)
+<p align="center"><a href="https://shivamjuyal.vercel.app/">🌐 Portfolio</a> · <a href="mailto:shivamjuyal.dev@gmail.com">📧 Email</a> · <a href="https://www.linkedin.com/in/shivamjuyal24/">💼 LinkedIn</a> · <a href="https://github.com/ShivamJuyal24">🐙 GitHub</a></p>
 
-Numbers: [10 merged PRs](https://github.com/search?q=author%3AShivamJuyal24+is%3Amerged+is%3Apr+-user%3AShivamJuyal24&type=pullrequests) across four external projects · [Quill 54% → 80% Hit@1](https://github.com/ShivamJuyal24/Quill#-evaluation), 50 questions · [ai-commit 2,459 downloads](https://www.npmjs.com/package/@the-white-wolf/ai-commit), through 01 Dec 2026
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg" />
+  <img src="assets/metrics-light.svg" width="100%" alt="10 merged PRs across four external projects; Quill Hit@1 improved from 54% to 80% on a 50-question offline evaluation; ai-commit had 2,459 npm downloads through 01 Dec 2026." />
+</picture>
+
+Proof: [merged PRs](https://github.com/search?q=author%3AShivamJuyal24+is%3Amerged+is%3Apr+-user%3AShivamJuyal24&type=pullrequests) · [Quill evaluation](https://github.com/ShivamJuyal24/Quill#-evaluation) · [ai-commit on npm](https://www.npmjs.com/package/@the-white-wolf/ai-commit)
 
 ## 🔨 Currently building
 
 **[Inflow](https://github.com/ShivamJuyal24/Inflow)** · in development — human-reviewed email agent for Gmail triage, reviewable drafts, approval-gated sending, and uncertain-send reconciliation. Calendar analysis and scheduling remain ongoing, not a completed public feature.
 
-Gmail → Classify → Draft → Human review → Send (approved only) · Reject → stop · Uncertain → reconcile<br />
+Gmail → Fetch → Classify → Draft → Human review → Send (approved only) · Reject → stop · Uncertain → reconcile<br />
 `TypeScript` · `LangGraph` · `Gmail API` · `PostgreSQL`
 
 ## 🚀 Selected systems
@@ -47,6 +52,6 @@ B.Tech in Computer Science & Engineering · Graphic Era Hill University · 2025
 
 ## 🧰 Stack
 
-`TypeScript` · `Python` · `Node.js` · `PostgreSQL` · `Redis` · `LangGraph` · `RAG evaluation` · `BullMQ` · `Docker` · `GitHub Actions`
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="20" alt="TypeScript logo" /> `TypeScript` · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="20" alt="Python logo" /> `Python` · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="20" alt="Node.js logo" /> `Node.js` · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="20" alt="PostgreSQL logo" /> `PostgreSQL` · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" width="20" alt="Redis logo" /> `Redis` · `LangGraph` · `RAG evaluation` · `BullMQ` · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="20" alt="Docker logo" /> `Docker` · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="20" alt="GitHub Actions logo" /> `GitHub Actions`
 
 Good systems leave room for a human decision. · [Contact](mailto:shivamjuyal.dev@gmail.com)

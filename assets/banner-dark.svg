@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Shivam Juyal · backend and AI systems engineer</title>
+  <desc id="desc">A quiet network of six connected nodes, with one sage-colored node, accompanies Shivam Juyal's name and role.</desc>
+  <rect width="1200" height="360" fill="#0D1110"/>
+  <path d="M0 .5H1200M0 359.5H1200M748 48V312" stroke="#232C27" stroke-width="1"/>
+  <g fill="#8A9488" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="1.5">
+    <text x="72" y="85">BACKEND / AI SYSTEMS · DEHRADUN, INDIA</text>
+    <text x="1012" y="330">SHIVAM / 2026</text>
+  </g>
+  <text x="68" y="197" fill="#E6E3D8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="78" font-weight="600" letter-spacing="-3">Shivam Juyal</text>
+  <text x="72" y="256" fill="#A9B98F" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26">Backend &amp; AI systems engineer.</text>
+  <g fill="none" stroke="#232C27" stroke-width="1">
+    <path d="M798 105 916 74 1039 114 1130 82M916 74 908 253 1086 244 1130 82M798 105 908 253M1039 114 1086 244"/>
+  </g>
+  <g fill="none" stroke="#8A9488" stroke-width="1">
+    <circle cx="798" cy="105" r="8"/><circle cx="916" cy="74" r="8"/>
+    <circle cx="1130" cy="82" r="8"/><circle cx="908" cy="253" r="8"/>
+    <circle cx="1086" cy="244" r="8"/>
+  </g>
+  <circle cx="1039" cy="114" r="8" fill="#A9B98F"/>
+</svg>

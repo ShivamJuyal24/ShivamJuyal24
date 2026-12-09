@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>🔍 Digging into <a href="https://github.com/search?q=author%3AShivamJuyal24+is%3Apr+is%3Amerged+-user%3AShivamJuyal24&amp;type=pullrequests">open-source codebases</a> and fixing what breaks.</strong><br>
-  ✉️ Got a junior backend role? <a href="mailto:shivamjuyal.dev@gmail.com">Drop me a line.</a>
+  ✉️ Got a junior backend role? <a href="mailto:shivamjuyal.dev@gmail.com">Let's talk.</a>
 </p>
 
 <p align="center">

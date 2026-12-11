@@ -7,11 +7,11 @@
 </p>
 
 <p align="center">
-  <img src="./assets/naruto.gif" width="100%" alt="Naruto Uzumaki">
+  <img src="https://raw.githubusercontent.com/ShivamJuyal24/ShivamJuyal24/HEAD/assets/naruto.gif" width="80%" alt="Naruto Uzumaki">
 </p>
 
 <p align="center">
-  <sub>Got a junior backend role?</sub>
+  Got a junior backend role?
 </p>
 
 <p align="center">
